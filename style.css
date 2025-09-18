@@ -1,0 +1,267 @@
+.main-container{
+    margin: 10px;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a17345;
+    height: 60px;
+    border: none;
+    border-radius: 34px;
+    padding: 10px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo p{
+    color: white;
+    font-size: 19px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.bars{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.bars a{
+    color: white;
+    text-decoration: none;
+}
+.but button{
+    background-color: #7c4a18;
+    color: white;
+    border: none;
+    height: 40px;
+    width: 140px;
+    border-radius: 15px;
+    align-items: center;
+}
+.but button:hover{
+    background-color: #664220;
+}
+.one{
+    padding: 10px;
+    color: white;
+    margin-top: 190px;
+    
+}
+
+.page-one{
+    padding: 20px;
+    background-image: url(./photo_2025-09-18_11-53-51.png);
+    background-size: cover;
+    height: 120vh;
+}
+.discover{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    margin-bottom: -30px;
+}
+
+h5{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.golden{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    margin-top: -40px;
+}
+.two{
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    gap: 100px;
+}
+.about{
+    color: #7c4a18;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.explore{
+    font-size: 28px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 20px;
+ 
+}
+.explore span{
+    color: #664220;
+}
+.three-texts .circle{
+    background-color: #7c4a18;
+    border-radius: 50%;
+    align-items: center;
+    height: 60px;
+    width: 20px;
+}
+.tour{
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.three{
+    background-image: url(./shfa.png);
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+}
+.three-cover h4{
+    margin-top: 90px;
+    font-size: 30px;
+}
+.three-texts{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.three-texts div{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid gray;
+    border-radius: 20px;
+    background-color: #3a2613;
+    height: 160px;
+    padding: 10px;
+}
+.four{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    background-color: #e4d1c0;
+    color: #664220;
+    height: 290vh;
+}
+.text-buttons p{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buttt{
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+}
+.buttt button{
+    height: 40px;
+    width: 140px;
+    border-radius: 20px;
+    border: 1px solid #664220;
+    color: #664220;
+    align-items: center;
+}
+.buttt .ancient{
+    background-color: #7c4a18;
+    color: white;
+}
+.images{
+    display: flex;
+    flex-direction: row;
+}
+.country img{
+    width: 270px;
+    height: 200px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+.country{
+    background-color: white;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    height: 330px;
+    width: 270px;
+    margin: 15px;
+    align-items: start;
+}
+
+.country .pyrad{
+    font-size: 12px;
+    margin-top: -10px;
+    margin-left: 10px;
+}
+.country a{
+    text-decoration: none;
+    color: #664220;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: -5px;
+    margin-left: 10px;
+}
+.country .count{
+    font-size: 15px;
+    margin-left: 10px;
+}
+.one-lay{
+    height: 350px;
+    width: 300px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.two-lay{
+    height: 350px;
+    width: 200px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.three-lay{
+    height: 550px;
+    width: 290px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.four-lay img{
+    height: 150px;
+    width: 150px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.layer-two img{
+    height: 150px;
+    width: 150px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.layer-one{
+    display: flex;
+}
+.four-last img{
+    height: 200px;
+    width: 250px;
+    border-radius: 15px;
+    margin: 10px;
+}
+.nee div img{
+    height: 150px;
+    width: 150px;
+    border-radius: 15px;
+    margin: 8px;
+}
+.five{
+    background-image: url(./photo_2025-09-18_11-53-49.jpg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.five .test{
+    font-size: 30px;
+}
+.five .profile{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+
+
+  
